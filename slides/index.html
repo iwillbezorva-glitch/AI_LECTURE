@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>슬라이드 목차 · 나를 알리는 나만의 브랜드</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --primary: #4A2E54; --accent: #C8962E; --bg: #FAF8FB; --border: #e8e0ec; }
+    body { font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; background: var(--bg); color: #1a1a1a; line-height: 1.6; }
+    header { background: var(--primary); color: #fff; padding: 40px 24px 36px; text-align: center; }
+    .badge { display: inline-block; background: rgba(255,255,255,0.18); color: #f0e6ff; font-size: 12px; font-weight: 600; padding: 4px 12px; border-radius: 20px; margin-bottom: 14px; }
+    header h1 { font-size: clamp(18px, 4vw, 28px); font-weight: 800; margin-bottom: 6px; }
+    header .sub { font-size: 14px; color: #d4b8e0; }
+    main { max-width: 680px; margin: 0 auto; padding: 40px 20px 80px; }
+    .section-label { font-size: 12px; font-weight: 700; letter-spacing: .1em; color: var(--primary); text-transform: uppercase; margin-bottom: 16px; }
+    .cards { display: flex; flex-direction: column; gap: 14px; }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; display: grid; grid-template-columns: 48px 1fr auto; align-items: center; gap: 0 18px; text-decoration: none; color: inherit; transition: box-shadow .18s, transform .18s; }
+    .card:hover { box-shadow: 0 6px 20px rgba(74,46,84,.13); transform: translateY(-2px); }
+    .card-num { width: 48px; height: 48px; border-radius: 50%; background: var(--primary); color: #fff; font-size: 18px; font-weight: 800; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .card-session { font-size: 11px; font-weight: 700; color: var(--accent); margin-bottom: 3px; }
+    .card-title { font-size: 16px; font-weight: 700; }
+    .card-desc { font-size: 13px; color: #6b6b6b; margin-top: 3px; }
+    .card-arrow { font-size: 18px; color: var(--border); transition: color .15s; }
+    .card:hover .card-arrow { color: var(--primary); }
+    .back-link { display: inline-block; margin-top: 36px; font-size: 14px; color: var(--primary); text-decoration: none; font-weight: 600; }
+    .back-link:hover { text-decoration: underline; }
+    footer { text-align: center; padding: 28px 20px; font-size: 12px; color: #bbb; border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="badge">슬라이드 모음 · B안 Reveal.js</div>
+  <h1>나를 알리는 나만의 브랜드</h1>
+  <p class="sub">AI를 활용한 브랜드 기획 프로젝트 · 2026 평택청담중학교 자유학기제</p>
+</header>
+
+<main>
+  <div class="section-label">차시별 슬라이드</div>
+  <div class="cards">
+
+    <a class="card" href="part4_slides.html">
+      <div class="card-num">4</div>
+      <div>
+        <div class="card-session">차시 4</div>
+        <div class="card-title">무드보드 시스템 이해 &amp; AI 활용</div>
+        <div class="card-desc">무드보드 개념 · AI 실습 프롬프트 · 실습 도구</div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <a class="card" href="part5_slides.html">
+      <div class="card-num">5</div>
+      <div>
+        <div class="card-session">차시 5</div>
+        <div class="card-title">제작 &amp; 공유</div>
+        <div class="card-desc">카드 3종 제작 · 문구 프롬프트 · 저작권 체크리스트</div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <a class="card" href="part6_slides.html">
+      <div class="card-num">6</div>
+      <div>
+        <div class="card-session">차시 6</div>
+        <div class="card-title">발표 &amp; 피드백</div>
+        <div class="card-desc">발표 흐름 · WWW/EBI 피드백 · 활동 마무리</div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+  </div>
+
+  <a class="back-link" href="../index.html">← 강의 목차로 돌아가기</a>
+</main>
+
+<footer>
+  2026 평택청담중학교 자유학기제 · 김인옥 강사 · 한국강사교육협회
+</footer>
+
+</body>
+</html>

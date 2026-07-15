@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>차시 6 — 발표 & 피드백</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --primary: #4A2E54;
+      --accent:  #C8962E;
+      --bg:      #FAF8FB;
+      --card-bg: #ffffff;
+      --text:    #1a1a1a;
+      --muted:   #6b6b6b;
+      --border:  #e8e0ec;
+    }
+    body { font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    .top-bar { background: var(--primary); padding: 14px 24px; display: flex; align-items: center; gap: 12px; }
+    .top-bar a { color: #d4b8e0; text-decoration: none; font-size: 14px; }
+    .top-bar a:hover { color: #fff; }
+    .top-bar .sep { color: #6b4f7a; }
+    .hero { background: var(--primary); color: #fff; padding: 40px 24px 36px; text-align: center; }
+    .hero .session-tag { display: inline-block; background: var(--accent); color: #fff; font-size: 12px; font-weight: 700; padding: 3px 12px; border-radius: 20px; margin-bottom: 14px; }
+    .hero h1 { font-size: clamp(20px, 4vw, 30px); font-weight: 800; }
+    main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+    .block { background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; padding: 28px 32px; margin-bottom: 20px; }
+    .block-title { font-size: 13px; font-weight: 700; letter-spacing: .08em; color: var(--accent); margin-bottom: 14px; text-transform: uppercase; }
+    ul { padding-left: 20px; }
+    ul li { margin-bottom: 8px; font-size: 15px; }
+    .activity-list { list-style: none; padding: 0; }
+    .activity-list li { display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 15px; }
+    .activity-list li:last-child { border-bottom: none; }
+    .activity-list .num { width: 26px; height: 26px; border-radius: 50%; background: var(--primary); color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+    .feedback-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 4px; }
+    .feedback-card { border-radius: 12px; padding: 18px 20px; }
+    .feedback-card.www { background: #eef7ee; border: 1px solid #b6ddb6; }
+    .feedback-card.ebi { background: #fff4e6; border: 1px solid #f5c97a; }
+    .feedback-card .fc-label { font-size: 12px; font-weight: 700; letter-spacing: .06em; margin-bottom: 6px; }
+    .feedback-card.www .fc-label { color: #2d7a2d; }
+    .feedback-card.ebi .fc-label { color: #b36b00; }
+    .feedback-card .fc-title { font-size: 16px; font-weight: 800; margin-bottom: 6px; }
+    .feedback-card .fc-desc { font-size: 13px; color: var(--muted); }
+    .tip { background: #f7f0ff; border-left: 4px solid var(--primary); border-radius: 0 10px 10px 0; padding: 14px 18px; font-size: 14px; color: var(--primary); margin-top: 16px; }
+    .nav-footer { display: flex; justify-content: space-between; margin-top: 40px; gap: 12px; }
+    .nav-btn { flex: 1; display: block; text-align: center; padding: 14px; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 15px; }
+    .nav-btn.prev { background: var(--card-bg); border: 1px solid var(--border); color: var(--muted); }
+    .nav-btn.home { background: var(--primary); color: #fff; }
+    .nav-btn:hover { opacity: .85; }
+  </style>
+</head>
+<body>
+
+<div class="top-bar">
+  <a href="index.html">← 목차로</a>
+  <span class="sep">/</span>
+  <span style="color:#fff; font-size:14px;">차시 6</span>
+</div>
+
+<div class="hero">
+  <div class="session-tag">차시 6</div>
+  <h1>발표 &amp; 피드백</h1>
+</div>
+
+<main>
+
+  <div class="block">
+    <div class="block-title">학습 목표</div>
+    <ul>
+      <li>완성된 브랜드를 발표하고 핵심을 5~7분 안에 전달할 수 있다.</li>
+      <li>친구의 작품에 건설적인 피드백을 주고받는 방법을 익힌다.</li>
+      <li>전체 프로젝트를 돌아보며 나만의 브랜드 스토리를 정리한다.</li>
+    </ul>
+  </div>
+
+  <div class="block">
+    <div class="block-title">활동 순서</div>
+    <ul class="activity-list">
+      <li><span class="num">1</span><span>브랜드 소개 (1분) — 컨셉·로고·무드보드 소개</span></li>
+      <li><span class="num">2</span><span>무드보드 발표 (1~2분) — 브랜드 색상·폰트·이미지 스타일 설명</span></li>
+      <li><span class="num">3</span><span>결과물 공유하기 (1~2분) — 소셜카드 3종 공유</span></li>
+      <li><span class="num">4</span><span>AI 활용 이야기 (1분) — 어떤 프롬프트를 썼고 어떻게 활용했는지</span></li>
+      <li><span class="num">5</span><span>피드백 받기 (1분) — 청중 질문 및 답변</span></li>
+    </ul>
+    <div class="tip">💡 발표는 '잘하는 것'이 아니라 '내 브랜드를 소개하는 것'입니다. 편하게 이야기하세요!</div>
+  </div>
+
+  <div class="block">
+    <div class="block-title">피드백 방법</div>
+    <div class="feedback-grid">
+      <div class="feedback-card www">
+        <div class="fc-label">WWW</div>
+        <div class="fc-title">잘한 점</div>
+        <div class="fc-desc">좋았던 점 2가지 이상<br>구체적으로 이야기해요</div>
+      </div>
+      <div class="feedback-card ebi">
+        <div class="fc-label">EBI</div>
+        <div class="fc-title">개선점</div>
+        <div class="fc-desc">더 좋아질 수 있는 점<br>비판이 아닌 제안으로</div>
+      </div>
+    </div>
+    <div class="tip">💡 피드백은 비판이 아니라 성장의 도구입니다. 메모하며 듣는 것이 좋아요.</div>
+  </div>
+
+  <div class="nav-footer">
+    <a class="nav-btn prev" href="part5.html">← 차시 5</a>
+    <a class="nav-btn home" href="index.html">목차로 →</a>
+  </div>
+
+</main>
+</body>
+</html>
